@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>review page</title>
+</head>
+<body>
+    <center>
+    <table cellspacing="0" cellpadding="5">
+        <tr>
+            <td bgcolor="bisque">Step 1: Account</td>
+            <td bgcolor="bisque">Step 2: Personal Details</td>
+            <td bgcolor="blue">Step 3: Your Review</td>
+        </tr>
+    </table>
+    </center>
+    <br><br><br>
+     <div align="center">
+    <form action="thankyou.html" method="post">
+    <fieldset  style="width: 450px; text-align: left;">
+        <legend>Your Review:</legend><br>
+        <label>How did you hear about us?</label>
+        <select name="select an option">
+            <option value="" selected disabled >--select an option</option>
+            <option value="Instagram">Instagram</option>
+            <option value="Facebook">Facebook</option>
+            <option value="Friend">Friend</option>
+            <option value="Advertisement">Advertisement</option>
+            <option value="Other">Other</option>
+        </select><br>
+        <br>
+        <label>Would you visit again?</label><br>
+        <input type="radio" name="visit" value="yes">yes
+        <input type="radio" name="visit" value="No">No
+        <input type="radio" name="visit" value="May be">May be <br>
+        <br>
+        <label>Comments:</label><br>
+        <textarea name="Comments" cols="30" rows="3" placeholder="Enter you comments here..." ></textarea><br>
+        <br>
+        <label>Documents:</label><br>
+        <input type="file" name="choose file" placeholder="choose file"><br>
+        <br>
+        <input type="checkbox" name="checkbox" checked> Sign me up for email updates <br>
+        <br><br><br>
+        <a href="./personal-details.html"><img width="85" height="30" src="./images/back.button.png" alt="back button"></a>
+        <input type="image" width="85" height="30" src="./images/submit.png" alt="submit button">
+    </fieldset>
+    </form>
+    </div>
+</body>
+</html>
